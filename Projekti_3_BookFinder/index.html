@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-widht,  initial-scale=1.0">
+        <title>BookFinder - Kirjahaku</title>
+
+        <!-- Bootstrap CSS-->
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!--Oma css-->
+        <link rel="stylesheet" href="css/style.css">
+
+        <!--jQuery-->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <!--Oma JavaScript-->
+        <script src="js/script.js" defer></script>
+
+    </head>
+
+
+
+<body>
+
+     <div class="page-wrapper">
+
+        <header class="bg-black text-white text-center py-4">
+            <h1>BookFinder</h1>
+            <p class="mb-1">Etsi kirjoja helposti yhdestä paikasta</p>
+        </header>
+
+        <main class="container py-5">
+            <section class="text-center mb-4">
+            <h2>Etsi kirjoja</h2>
+            <p>Kirjoita kirjan nimi tai kirjailijan nimi hakukenttään.</p>
+
+             <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+
+                    <div class="input-group">
+                        <input
+                            type="text"
+                         id="searchInput"
+                            class="form-control"
+                         placeholder="Harry Potter"
+                        >
+
+                        <button id="searchButton" class="btn btn-primary">
+                            Hae kirjoja
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <section>
+             <div id="message" class="text-center mb-3"></div>
+
+                <div id="bookResults" class="row g-4">
+                <!--tähän tulee kirjat-->
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="bg-black text-white text-center py-3">
+            <p class="mb-0">BookFinder - Projekti</p>
+        </footer>
+
+       
+    </div>
+</body>
+</html>
