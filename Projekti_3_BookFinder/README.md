@@ -40,10 +40,11 @@ Projektissa on käytetty seuraavia teknologioita ja kirjastoja:
 
 5. Linkit
 
-- Github-repositorio:
-- Netlify-linkki:
-- Projektin esittelyvideo:
+- Github-repositorio: https://github.com/osm177/Projekti_1_DOM_Skriptaus/blob/main/Projekti_3_BookFinder/README.md
 
+- Netlify-linkki: classy-stroopwafel-449bc1.netlify.app
+
+- Projektin esittelyvideo:
 
 6. Tekoälyn käyttö
 
