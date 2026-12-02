@@ -48,4 +48,4 @@ Projektissa on käytetty seuraavia teknologioita ja kirjastoja:
 6. Tekoälyn käyttö
 
 Projektin toteutuksessä on hyödynnetty Chatgpt- tekoälyä apuvälineenä.
-Tekoälyä käytettiin erityisesti JavaScript ja jQuery- koodin ymmärtämiseen, virheiden etsimiseen ja korjaamiseen.
+Tekoälyä käytettiin erityisesti JavaScript ja jQuery- koodin ymmärtämiseen, virheiden etsimiseen ja opetteluun.
