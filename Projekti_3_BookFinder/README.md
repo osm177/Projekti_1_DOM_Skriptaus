@@ -44,7 +44,7 @@ Projektissa on käytetty seuraavia teknologioita ja kirjastoja:
 
 - Netlify-linkki: https://fancy-medovik-08392a.netlify.app/
 
-- Projektin esittelyvideo:
+- Projektin esittelyvideo: https://youtu.be/SxdTwTeHIs0
 
 6. Tekoälyn käyttö
 
