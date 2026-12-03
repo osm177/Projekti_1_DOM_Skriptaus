@@ -42,7 +42,7 @@ Projektissa on käytetty seuraavia teknologioita ja kirjastoja:
 
 - Github-repositorio: https://github.com/osm177/Projekti_1_DOM_Skriptaus/blob/main/Projekti_3_BookFinder/README.md
 
-- Netlify-linkki: classy-stroopwafel-449bc1.netlify.app
+- Netlify-linkki: https://fancy-medovik-08392a.netlify.app/
 
 - Projektin esittelyvideo:
 
